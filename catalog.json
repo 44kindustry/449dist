@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "products": [
+    {
+      "id": "printbridge-server",
+      "name": "PrintBridge Server",
+      "category": "PRINT / SERVER",
+      "description": "프린터 연결 PC에서 인쇄 요청을 수신하고 처리하는 서버 프로그램.",
+      "icon": "PS",
+      "group": "PrintBridge"
+    },
+    {
+      "id": "printbridge-client",
+      "name": "PrintBridge Client",
+      "category": "PRINT / CLIENT",
+      "description": "사용자 PC에서 인쇄 요청을 전송하는 클라이언트 프로그램.",
+      "icon": "PC",
+      "group": "PrintBridge"
+    },
+    {
+      "id": "gptome",
+      "name": "GPTOME",
+      "category": "PRODUCTIVITY",
+      "description": "데스크톱 AI 작업 환경.",
+      "icon": "GT",
+      "group": "Other"
+    },
+    {
+      "id": "oozy-sales",
+      "name": "OOZY Sales",
+      "category": "SALES",
+      "description": "카페 매출 집계 및 운영 관리.",
+      "icon": "OZ",
+      "group": "Other"
+    },
+    {
+      "id": "uwash-sales",
+      "name": "UWash Sales",
+      "category": "SALES",
+      "description": "셀프세차장 매출 집계 및 관리.",
+      "icon": "UW",
+      "group": "Other"
+    },
+    {
+      "id": "kcem-maru",
+      "name": "KCEM MARU",
+      "category": "MUSEUM",
+      "description": "박물관 운영 및 키오스크 프로그램.",
+      "icon": "KM",
+      "group": "Other"
+    }
+  ]
+}

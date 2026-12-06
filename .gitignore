@@ -1,0 +1,16 @@
+# Distribution metadata only; publish binaries through GitHub Releases.
+*.exe
+*.msi
+*.zip
+*.pfx
+*.p12
+*.pem
+*.key
+.env
+.env.*
+*.local
+secrets/
+private/
+source/
+build/
+dist/

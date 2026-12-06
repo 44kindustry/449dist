@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "productId": "printbridge-server",
+  "channel": "stable",
+  "status": "preparing",
+  "developmentVersion": "2.0.1",
+  "version": null,
+  "publishedAt": null,
+  "releaseTag": null,
+  "minimumUpdaterVersion": null,
+  "assets": {
+    "installer": null,
+    "update": null
+  },
+  "releaseNotes": null
+}

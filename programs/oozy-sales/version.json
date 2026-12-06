@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "productId": "oozy-sales",
+  "channel": "stable",
+  "status": "preparing",
+  "developmentVersion": null,
+  "version": null,
+  "publishedAt": null,
+  "releaseTag": null,
+  "minimumUpdaterVersion": null,
+  "assets": {
+    "installer": null,
+    "update": null
+  },
+  "releaseNotes": null
+}
