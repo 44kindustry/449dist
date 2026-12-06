@@ -7,7 +7,8 @@
       "category": "PRINT / SERVER",
       "description": "프린터 연결 PC에서 인쇄 요청을 수신하고 처리하는 서버 프로그램.",
       "icon": "PS",
-      "group": "PrintBridge"
+      "group": "PrintBridge",
+      "developmentVersion": "2.0.1"
     },
     {
       "id": "printbridge-client",
@@ -15,7 +16,8 @@
       "category": "PRINT / CLIENT",
       "description": "사용자 PC에서 인쇄 요청을 전송하는 클라이언트 프로그램.",
       "icon": "PC",
-      "group": "PrintBridge"
+      "group": "PrintBridge",
+      "developmentVersion": "2.0.1"
     },
     {
       "id": "gptome",

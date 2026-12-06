@@ -8,21 +8,17 @@ Settings → Pages → Build and deployment → Source: Deploy from a branch →
 예상 홈페이지: https://44kindustry.github.io/449dist/
 정적 HTML/CSS/JS만 사용한다. .nojekyll 포함. Pages가 활성화되기 전에는 위 주소가 열리지 않을 수 있다.
 
-## PrintBridge 독립 릴리스
-서버: printbridge-server-v2.0.1
-클라이언트: printbridge-client-v2.0.1
-각 제품의 태그는 제품 ID + -v + 숫자 버전(예: 2.0.1)으로 지정한다. 저장소 전체의 latest 릴리스는 사용하지 않는다.
-설치 EXE 이름: printbridge-server-setup.exe / printbridge-client-setup.exe
-업데이트 ZIP 이름: printbridge-server-update.zip / printbridge-client-update.zip
-각 새 버전은 새 태그를 사용한다. 이미 공개한 버전의 바이너리는 재사용/교체하지 않는다.
-
-1. 신뢰할 수 있는 빌드 환경에서 제품별 EXE와 ZIP을 생성하고 테스트한다. 비밀정보 포함 여부를 검사한다.
-2. GitHub Releases에서 해당 제품의 새 태그로 Release를 작성하고 실제 파일을 첨부한다. draft나 prerelease가 아닌 정식 Release로 게시한다.
-3. 실제 파일 다운로드 및 SHA-256(Windows PowerShell Get-FileHash -Algorithm SHA256), 파일 바이트 수를 확인한다.
-4. 해당 제품의 programs/<product-id>/version.json만 업데이트한다. schemaVersion=1, channel=stable, status=ready, version="2.0.1", publishedAt=ISO 8601 UTC, releaseTag=해당 태그, assets.installer 및 assets.update는 각각 아래 형식이다. 없는 자산은 null 유지. releaseNotes는 공개 설명 문자열 또는 null.
-5. Pages 반영 후 홈페이지, 고정 다운로드 링크, JSON, 실제 파일 다운로드 및 해시를 검증한다. 등록 전에 ready로 변경하지 않는다.
-
-자산 형식: {"name":"printbridge-server-setup.exe","url":"https://github.com/44kindustry/449dist/releases/download/printbridge-server-v2.0.1/printbridge-server-setup.exe","sha256":"실제 파일의 64자리 16진수 SHA-256","sizeBytes":실제 파일 바이트 수}
+## 릴리스 자동 감지
+홈페이지와 고정 다운로드 페이지는 공개 GitHub Releases API를 직접 조회한다. 브라우저에 토큰을 넣지 않는다. 정식 릴리스만 사용하며 제품별로 유효한 첨부 파일이 있는 가장 높은 숫자 버전을 선택한다. API 오류 시 다운로드를 비활성화한다.
+- 통합 태그: printbridge-v2.0.1 (서버/클라이언트 파일명을 구분)
+- 독립 태그: printbridge-server-v2.0.2 / printbridge-client-v2.0.2
+- 기타 제품: <product-id>-v<major.minor.patch>
+- 권장 파일명: <product-id>-setup.exe / <product-id>-update.zip
+- 기존 서버 파일명 PrintBridgeServer_Setup_v2.0.1.exe 및 클라이언트 파일명 449Industries_PrintBridge_Setup_v2_0_1.exe도 지원한다. 버전 숫자는 태그와 일치해야 한다.
+- GitHub가 제공하는 SHA-256 digest, 크기, uploaded 상태, 정확한 저장소 다운로드 URL이 모두 유효한 파일만 활성화한다.
+- ZIP 없는 경우 ZIP 버튼은 준비 중 유지. EXE와 ZIP은 같은 제품/같은 릴리스 버전을 사용하며 다른 버전의 파일을 혼합하지 않는다.
+새 정식 릴리스에 파일을 업로드하면 홈페이지를 새로 열거나 새로고침할 때 자동 반영된다. 공개 API 요청 한도/오류 시 잠시 후 재시도한다. version.json은 자동 생성 스냅샷으로 사용하며 웹 페이지는 이에 의존하지 않는다.
+릴리스 파일은 공개 전 비밀정보 검사와 실제 설치/업데이트 테스트를 수행한다. 이미 공개한 버전의 파일을 덮어쓰지 않는다.
 
 ## 고정 주소
 버전 JSON: https://44kindustry.github.io/449dist/programs/printbridge-server/version.json
