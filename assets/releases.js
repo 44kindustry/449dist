@@ -16,6 +16,8 @@ function namesFor(id,version,kind){
   if(id==="printbridge-server")names.push(kind==="installer"?"PrintBridgeServer_Setup_v"+version+".exe":"PrintBridgeServer_Update_v"+version+".zip");
   if(id==="printbridge-client")names.push(kind==="installer"?"PrintBridgeClient_Setup_v"+version+".exe":"PrintBridgeClient_Update_v"+version+".zip");
   if(id==="printbridge-client"&&kind==="installer")names.push("449Industries_PrintBridge_Setup_v"+version.replace(/\./g,"_")+".exe");
+  if(kind==="update"&&id==="printbridge-server")names.push("PrintBridge_server_Update_"+version+".zip");
+  if(kind==="update"&&id==="printbridge-client")names.push("PrintBridge_client_Update_"+version+".zip");
   return names;
 }
 function validAsset(id,version,tag,kind,a){
