@@ -4,23 +4,23 @@
   "channel": "stable",
   "status": "ready",
   "developmentVersion": "2.0.1",
-  "version": "2.0.7",
-  "publishedAt": "2026-12-07T13:32:54Z",
-  "releaseTag": "printbridge-v2.0.7",
+  "version": "2.0.9",
+  "publishedAt": "2026-12-07T14:12:41Z",
+  "releaseTag": "printbridge-v2.0.9",
   "minimumUpdaterVersion": null,
   "assets": {
     "installer": {
-      "name": "449Industries_PrintBridge_Setup_v2_0_7.exe",
-      "url": "https://github.com/44kindustry/449dist/releases/download/printbridge-v2.0.7/449Industries_PrintBridge_Setup_v2_0_7.exe",
-      "sha256": "d43621480b55ef61a9ae9b679fa1694a442305f7863e823ab6e7c12f91566b4e",
-      "sizeBytes": 50532784
+      "name": "449Industries_PrintBridge_Setup_v2_0_9.exe",
+      "url": "https://github.com/44kindustry/449dist/releases/download/printbridge-v2.0.9/449Industries_PrintBridge_Setup_v2_0_9.exe",
+      "sha256": "4f7dcf42a6373ca107442a0035af3930b23d9f3fda9c09151c2ccf6353bfaebb",
+      "sizeBytes": 50610390
     },
     "update": {
-      "name": "PrintBridge_client_Update_2.0.7.zip",
-      "url": "https://github.com/44kindustry/449dist/releases/download/printbridge-v2.0.7/PrintBridge_client_Update_2.0.7.zip",
-      "sha256": "1aa934727dbff01a4a3964269b39a28a33857974a38017cee405d5081a8df1e6",
-      "sizeBytes": 50026927
+      "name": "PrintBridge_client_Update_2.0.9.zip",
+      "url": "https://github.com/44kindustry/449dist/releases/download/printbridge-v2.0.9/PrintBridge_client_Update_2.0.9.zip",
+      "sha256": "659c1c42481fead311783c8766e383766342ace16a471e62c5b50ba88d30835b",
+      "sizeBytes": 50104558
     }
   },
-  "releaseNotes": "## PrintBridge v2.0.7 — Simple Manager\n- 메인 화면을 연결 상태, PrintBridge 업데이트, 배포 중심으로 간소화\n- 인증 및 다운로드 폴더는 설정, 연결 테스트와 로그 및 수동 복구는 디버그로 이동\n- 다운로드 폴더 한 곳만 설정, 활성 개발 소스와 Release 폴더 자동 관리\n- 개발 PC는 소스 ZIP 자동 빌드 및 설치, 일반 PC는 GitHub 설치 EXE 업데이트\n- 검증된 Release 자동 재사용 및 정식 배포\n- 클라이언트 종료 신호, 업데이트 전 프로세스 대기, 중복 실행 검사 개선\n- 상태 파일 원자적 저장 충돌 완화\n- 기존 인쇄 데이터와 설정 유지, 수동 설치 ZIP 복구 유지"
+  "releaseNotes": "## PrintBridge v2.0.9 — Server / Client Role Separation\n- 서버 전용 관리 화면: 다크 네이비 테마, 배포·개발 모드·소스 ZIP 폴더 설정 완전 제외. 동일 PC의 클라이언트 개발 설정에도 영향 없음.\n- 서버 실행 시 및 6시간 간격으로 GitHub 정식 릴리스 확인. 신규 서버 설치 EXE 자동 다운로드 및 SHA-256/크기 검증, 인쇄·동기화 완료 후 설치 및 백그라운드 재실행.\n- 관리자 권한 요청(UAC)은 Windows 정책에 따름. 실패/취소 후 같은 버전의 반복 자동 설치 방지, 수동 업데이트 버튼으로 재시도 가능.\n- 지정된 브릿지/서버 랙 아이콘을 서버 EXE, 설치 프로그램, 관리 창, 시스템 트레이에 적용. 트레이 아이콘 클릭 또는 F10으로 관리 화면 열기.\n- 클라이언트는 기존 밝은 UI 및 아이콘 유지. 개발 PC 모드일 때만 소스 업데이트/배포 버튼 사용. 일반 클라이언트는 수동 인터넷 업데이트 유지.\n- 기존 로컬 설치 ZIP 복구, Supabase 설정/인쇄 엔진/배포 파일명 규칙 유지."
 }
