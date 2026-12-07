@@ -15,7 +15,12 @@
       "sha256": "9c56a82496ed020df0ded39a0b3f71b4463e1086526cdd701fe658963ed60419",
       "sizeBytes": 16042716
     },
-    "update": null
+    "update": {
+      "name": "PrintBridge_server_Update_2.0.7.zip",
+      "url": "https://github.com/44kindustry/449dist/releases/download/printbridge-v2.0.7/PrintBridge_server_Update_2.0.7.zip",
+      "sha256": "4f9db1ef50d276e618927c72dffc253b8d5f66f13d8503757937fc2bb1ad4f37",
+      "sizeBytes": 15495151
+    }
   },
   "releaseNotes": "## PrintBridge v2.0.7 — Simple Manager\n- 메인 화면을 연결 상태, PrintBridge 업데이트, 배포 중심으로 간소화\n- 인증 및 다운로드 폴더는 설정, 연결 테스트와 로그 및 수동 복구는 디버그로 이동\n- 다운로드 폴더 한 곳만 설정, 활성 개발 소스와 Release 폴더 자동 관리\n- 개발 PC는 소스 ZIP 자동 빌드 및 설치, 일반 PC는 GitHub 설치 EXE 업데이트\n- 검증된 Release 자동 재사용 및 정식 배포\n- 클라이언트 종료 신호, 업데이트 전 프로세스 대기, 중복 실행 검사 개선\n- 상태 파일 원자적 저장 충돌 완화\n- 기존 인쇄 데이터와 설정 유지, 수동 설치 ZIP 복구 유지"
 }
